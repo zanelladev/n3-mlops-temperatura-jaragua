@@ -21,21 +21,21 @@
   "promovido_em": "2026-11-07T20:55:08+00:00",
   "anteriores": [],
   "ultima_decisao": {
-    "cycle_id": "20261203-133336",
-    "data_version": "dv-20261126-f4111a98",
+    "cycle_id": "20261204-194540",
+    "data_version": "dv-20261127-ebf74a26",
     "decisao": "mantido",
-    "motivo": "melhora de -0,2% sobre o vigente, abaixo do limiar de 2%",
+    "motivo": "melhora de 0,6% sobre o vigente, abaixo do limiar de 2%",
     "vencedor": "B",
     "algoritmo_vencedor": "hist_gradient_boosting",
-    "run_id_vencedor": "9bfc9e255750412e8a156fde45e9418d",
+    "run_id_vencedor": "d52843baec6e4e7bafc7132b606f4d7b",
     "run_id_vigente": "63182e0a1f344b449fc6b3baa7e97bb7",
-    "mae_vencedor": 1.9253247973634182,
-    "mae_vigente": 1.9218471615244512,
-    "mae_persistencia": 2.588767123287671,
+    "mae_vencedor": 1.9140868631222923,
+    "mae_vigente": 1.925050678799242,
+    "mae_persistencia": 2.5961643835616437,
     "limiar_melhoria": 0.02,
     "janela_validacao": [
-      "2025-10-27",
-      "2026-10-26"
+      "2025-10-28",
+      "2026-10-27"
     ]
   }
 }

@@ -1,0 +1,178 @@
+{
+  "cycle_id": "20261204-194540",
+  "data_version": "dv-20261127-ebf74a26",
+  "inicio_utc": "2026-12-04T19:45:40+00:00",
+  "evento": "schedule",
+  "github_run_id": "47411437232",
+  "lote": {
+    "n_novos": 1,
+    "arquivo": "lote_20261127_20261127.csv",
+    "inicio": "2026-11-27",
+    "fim": "2026-11-27",
+    "consultado": [
+      "2026-11-27",
+      "2026-12-04"
+    ]
+  },
+  "dados": {
+    "linhas": 6175,
+    "inicio": "2010-01-01",
+    "fim": "2026-11-27",
+    "lotes": [
+      "lote_20100101_20261024",
+      "lote_20261025_20261031",
+      "lote_20261101_20261101",
+      "lote_20261102_20261102",
+      "lote_20261103_20261103",
+      "lote_20261104_20261104",
+      "lote_20261105_20261105",
+      "lote_20261106_20261106",
+      "lote_20261107_20261107",
+      "lote_20261108_20261108",
+      "lote_20261109_20261109",
+      "lote_20261110_20261110",
+      "lote_20261111_20261111",
+      "lote_20261112_20261112",
+      "lote_20261113_20261113",
+      "lote_20261114_20261114",
+      "lote_20261115_20261115",
+      "lote_20261116_20261116",
+      "lote_20261117_20261117",
+      "lote_20261118_20261118",
+      "lote_20261119_20261119",
+      "lote_20261120_20261120",
+      "lote_20261121_20261121",
+      "lote_20261122_20261122",
+      "lote_20261123_20261123",
+      "lote_20261124_20261125",
+      "lote_20261126_20261126",
+      "lote_20261127_20261127"
+    ]
+  },
+  "janelas": {
+    "treino": [
+      "2010-01-07",
+      "2025-10-27",
+      5773
+    ],
+    "validacao": [
+      "2025-10-28",
+      "2026-10-27",
+      365
+    ],
+    "teste": [
+      "2026-10-28",
+      "2026-11-26",
+      30
+    ],
+    "proximo": [
+      "2026-12-03",
+      "2026-12-03",
+      1
+    ]
+  },
+  "diagnostico": {
+    "antes": {
+      "linhas": 6175,
+      "datas_duplicadas": 0,
+      "dias_faltando": 0,
+      "tmin_maior_que_tmax": 0
+    },
+    "depois": {
+      "linhas": 6175,
+      "datas_duplicadas": 0,
+      "dias_faltando": 0,
+      "tmin_maior_que_tmax": 0
+    }
+  },
+  "provisorio": {
+    "inicio": "2026-11-28",
+    "fim": "2026-12-03",
+    "dias": 6,
+    "fonte": "Open-Meteo Forecast API, dado provisório dos modelos de previsão (licença CC BY 4.0)"
+  },
+  "votacao": {
+    "run_id": "0edb50aae26246268900b01ceae3cbf4",
+    "features": [
+      "tmed",
+      "dia_ano_cos",
+      "tmin",
+      "vento_dir_cos",
+      "tmax",
+      "radiacao",
+      "pressao_delta",
+      "rajada"
+    ],
+    "n": 8
+  },
+  "competicao": {
+    "A": {
+      "algoritmo": "ridge",
+      "run_id": "63b6184ef9d84e79ad682ca65525e224",
+      "model_uri": "models:/m-ce04f82db3614e998c90a42c2bcdd08a",
+      "validacao": {
+        "mae": 1.9654600142741825,
+        "rmse": 2.50528563278884,
+        "r2": 0.6873554044842263
+      }
+    },
+    "B": {
+      "algoritmo": "hist_gradient_boosting",
+      "run_id": "d52843baec6e4e7bafc7132b606f4d7b",
+      "model_uri": "models:/m-52d581db9dc34bf593c12d3de023ace9",
+      "validacao": {
+        "mae": 1.9140868631222923,
+        "rmse": 2.461415058061379,
+        "r2": 0.698209102720497
+      }
+    },
+    "persistencia": {
+      "mae": 2.5961643835616437,
+      "rmse": 3.3247679906695478,
+      "r2": 0.4493709508102407
+    },
+    "treino_ate": "2025-10-27",
+    "janela_validacao": [
+      "2025-10-28",
+      "2026-10-27"
+    ]
+  },
+  "decisao": {
+    "cycle_id": "20261204-194540",
+    "data_version": "dv-20261127-ebf74a26",
+    "decisao": "mantido",
+    "motivo": "melhora de 0,6% sobre o vigente, abaixo do limiar de 2%",
+    "vencedor": "B",
+    "algoritmo_vencedor": "hist_gradient_boosting",
+    "run_id_vencedor": "d52843baec6e4e7bafc7132b606f4d7b",
+    "run_id_vigente": "63182e0a1f344b449fc6b3baa7e97bb7",
+    "mae_vencedor": 1.9140868631222923,
+    "mae_vigente": 1.925050678799242,
+    "mae_persistencia": 2.5961643835616437,
+    "limiar_melhoria": 0.02,
+    "janela_validacao": [
+      "2025-10-28",
+      "2026-10-27"
+    ],
+    "run_id": "dbb1432d090c41d9bc3eccf006c1d6ff"
+  },
+  "previsoes": {
+    "run_id": "5485b670c9594717afacf0328a250cf1",
+    "mae_teste": 1.6980457073302542,
+    "mae_persistencia_teste": 2.43,
+    "dias_teste": 30,
+    "data_alvo": "2026-12-04",
+    "previsto": 24.66
+  },
+  "monitoramento": {
+    "run_id": "3f81e17512b2442c94a44df7f3f76911",
+    "alerta": false,
+    "motivos": [],
+    "psi_sazonal_max": 0.32143979283201995,
+    "psi_anual_max": 0.6430507618009584,
+    "razao_mae": 0.6842807969333686,
+    "backtest_taxa_anual": 0.7172774869109948,
+    "backtest_taxa_sazonal": 0.031413612565445025
+  },
+  "fim_utc": "2026-12-04T19:46:17+00:00"
+}
