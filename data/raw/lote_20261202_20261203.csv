@@ -1,0 +1,3 @@
+data,tmax,tmin,tmed,umidade,orvalho,pressao,nuvens,vento_max,vento_med,rajada,vento_dir,chuva,radiacao
+2026-12-02,30.5,20.7,25.9,81.0,22.2,1007.9,99.0,19.4,9.4,52.9,275.0,3.2,16.81
+2026-12-03,21.3,18.3,20.0,83.0,17.0,1019.0,100.0,14.5,7.6,33.8,108.0,3.3,8.32
